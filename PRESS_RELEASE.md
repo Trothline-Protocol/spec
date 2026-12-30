@@ -38,7 +38,7 @@ For more information, specification documents, and open-source proxy middleware,
 
 | Contact Role | Details | Reference |
 | :---- | :---- | :---- |
-| **Executive Contact** | Naomi Lyons, Founder & Chief Architect | naomi@garatechnology.co.uk |
+| **Executive Contact** | Naomi Lyons, Founder & Chief Architect | contact@trothline.co.uk |
 | **Media Liaison** | [Melanie Childs](mailto:melanie@tallpr.com) | Press & Communications Team |
 | **Primary Location** | Southampton, United Kingdom | [Southampton](https://www.google.com/maps/place/Southampton/data=!4m2!3m1!19sChIJCSkVvleJc0gR8HHaTGpajKc) |
 | **Specification File** | Trothline Protocol Specification v1.0 | File |

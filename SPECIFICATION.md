@@ -78,7 +78,7 @@ Enforcement proxies MUST emit a JSON-formatted Call Detail Record (CDR) upon com
   "tx_id": "tx_child_002",
   "parent_tx_id": "tx_parent_001",
 
-  "sender_address": "trothline://agent.garatechnology.co.uk/node-8812",
+  "sender_address": "trothline://agent.trothline.org/node-8812",
 
   "recipient_address": "trothline://agent.partner.com/billing-v2",
   "timestamp": "2026-09-24T11:07:57Z",
