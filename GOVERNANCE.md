@@ -27,6 +27,8 @@ The Trothline Protocol Specification text and schemas are licensed under the **A
 
 The example code in the specification, and any official reference implementations, SDKs and test suites published in future, are licensed under the Apache License, Version 2.0 with structured attribution via the NOTICE file.
 
+Commercial products and services of Trothline Limited are not reference implementations and are not covered by this section, even where they implement the protocol. They are supplied under their own terms.
+
 ## **2.3 Royalty-Free (RF) Patent Commitment**
 
 To ensure that implementers can adopt the Protocol without legal friction or patent infringement concerns:
