@@ -1,8 +1,8 @@
-Copyright (c) 2026 Naomi Garratt / Trothline Limited. Licensed under the Apache License, Version 2.0 ([http://www.apache.org/licenses/LICENSE-2.0](http://www.apache.org/licenses/LICENSE-2.0)).
+Copyright (c) 2026 Trothline Limited. Licensed under the Apache License, Version 2.0 ([http://www.apache.org/licenses/LICENSE-2.0](http://www.apache.org/licenses/LICENSE-2.0)).
 
 **Document Version:** 1.0.0  
 **Effective Date:** September 24, 2026  
-**Copyright:** Copyright (c) 2026 Naomi Garratt / Trothline Limited  
+**Copyright:** Copyright (c) 2026 Trothline Limited  
 **License:** Licensed under the Apache License, Version 2.0 ([http://www.apache.org/licenses/LICENSE-2.0](http://www.apache.org/licenses/LICENSE-2.0))
 
 # **Trothline Protocol: identity, routing and delegation auditing for autonomous AI agents**
@@ -83,7 +83,7 @@ Trothline Protocol provides native framework integration wrappers and decorators
 
 # **Specification & Governance**
 
-* **Specification Text:** Licensed under [Creative Commons Attribution 4.0 International (CC-BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+* **Specification Text:** Licensed under the [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0).
 * **Reference Implementation:** Licensed under the [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0) (includes standard copyright headers and NOTICE requirements).
 * **Patent Policy:** Royalty-Free (RF) Patent Commitment (W3C-style) protecting all adopters and implementers.
 

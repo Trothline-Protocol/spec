@@ -2,14 +2,14 @@
 
 **Document Version:** 1.0.0  
 **Effective Date:** September 24, 2026  
-Copyright (c) 2026 Naomi Garratt / Trothline Limited  
+Copyright (c) 2026 Trothline Limited  
 Licensed under the Apache License, Version 2.0 ([http://www.apache.org/licenses/LICENSE-2.0](http://www.apache.org/licenses/LICENSE-2.0))
 
 # **Summary Matrix**
 
-| Governance Dimension | Specification & Schemas (CC-BY 4.0) | Reference Code & SDKs | Essential Patent Claims |
+| Governance Dimension | Specification & Schemas | Reference Code & SDKs | Essential Patent Claims |
 | :---- | :---- | :---- | :---- |
-| **Licensing Model** | Creative Commons CC-BY 4.0 | Apache License 2.0 | Royalty-Free (RF) Non-Assertion |
+| **Licensing Model** | Apache License 2.0 | Apache License 2.0 | Royalty-Free (RF) Non-Assertion |
 | **Primary Steward** | Technical Steering Committee (TSC) | Open Source Maintainers / TSC | Industry Alliance / Consortium (Phase 4\) |
 | **Contribution Path** | Public RFC Process (trothline-protocol/spec) | GitHub Code Reviews / CI | Contributor License Agreement (CLA) |
 
@@ -21,7 +21,7 @@ The Trothline Protocol is established as an open, telecom-inspired royalty-free 
 
 ## **2.1 Specification Licensing**
 
-The Trothline Protocol Specification text and schemas are published under the **Creative Commons Attribution 4.0 International License (CC-BY 4.0)**. Anyone is free to copy, redistribute, modify, and build upon the specification text provided attribution is given.
+The Trothline Protocol Specification text and schemas are licensed under the **Apache License, Version 2.0**. Anyone is free to copy, redistribute, modify, and build upon the specification text under the terms of that license, including its notice and attribution requirements.
 
 ## **2.2 Reference Code & SDK Licensing**
 
