@@ -1,15 +1,17 @@
-Copyright (c) 2026 Naomi Garratt / Garratt Technology Ltd. Licensed under the Apache License, Version 2.0 ([http://www.apache.org/licenses/LICENSE-2.0](http://www.apache.org/licenses/LICENSE-2.0)).
+Copyright (c) 2026 Naomi Garratt / Trothline Limited. Licensed under the Apache License, Version 2.0 ([http://www.apache.org/licenses/LICENSE-2.0](http://www.apache.org/licenses/LICENSE-2.0)).
 
 The Trothline Protocol specification is licensed under the Creative Commons Attribution 4.0 International License (CC-BY 4.0). Reference implementations, SDKs, and proxy middleware are released under the Apache License, Version 2.0.
 
 **Document Version:** 1.0.0  
 **Effective Date:** September 24, 2026  
-**Copyright:** Copyright (c) 2026 Naomi Garratt / Garratt Technology Ltd  
+**Copyright:** Copyright (c) 2026 Naomi Garratt / Trothline Limited  
 **License:** Licensed under the Apache License, Version 2.0 ([http://www.apache.org/licenses/LICENSE-2.0](http://www.apache.org/licenses/LICENSE-2.0))
 
 # **Trothline Protocol: Launch Press Release**
 
 # **OFFICIAL PRESS RELEASE**
+
+*Note: This press release was originally issued by Garratt Technology Ltd on September 24, 2026. Since October 1, 2026, the company behind the Trothline Protocol is Trothline Limited.*
 
 **FOR IMMEDIATE RELEASE**
 

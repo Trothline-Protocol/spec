@@ -4,9 +4,9 @@ Apache License 2.0 Official Notice Document
 
 # **Trothline Protocol**
 
-Copyright (c) 2026 Naomi Garratt / Garratt Technology Ltd
+Copyright (c) 2026 Naomi Garratt / Trothline Limited
 
-This product includes software and technical specifications developed for Trothline Protocol by Naomi Garratt / Garratt Technology Ltd.
+This product includes software and technical specifications developed for Trothline Protocol by Naomi Garratt / Trothline Limited.
 
 Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License.  
 You may obtain a copy of the License at

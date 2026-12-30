@@ -1,4 +1,4 @@
-Copyright (c) 2026 Naomi Garratt / Garratt Technology Ltd. Licensed under the Apache License, Version 2.0 ([http://www.apache.org/licenses/LICENSE-2.0](http://www.apache.org/licenses/LICENSE-2.0)).
+Copyright (c) 2026 Naomi Garratt / Trothline Limited. Licensed under the Apache License, Version 2.0 ([http://www.apache.org/licenses/LICENSE-2.0](http://www.apache.org/licenses/LICENSE-2.0)).
 
 # **Trothline Protocol Technical Specification**
 
