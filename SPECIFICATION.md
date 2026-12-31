@@ -2,8 +2,8 @@ Copyright (c) 2026 Trothline Limited. Licensed under the Apache License, Version
 
 # **Trothline Protocol Technical Specification**
 
-**Document Version:** 1.0.0  
-**Status:** Released  
+**Document Version:** 1.0.0-draft  
+**Status:** Draft for public comment. Not ready for production use.  
 **Effective Date:** September 24, 2026  
 **Author:** Naomi Garratt
 
@@ -16,6 +16,9 @@ This specification establishes:
 * Layer 1 identity generation, registry key mapping, and dynamic address rotation protocols.
 * Layer 2 transport proxy headers and signature verification workflows.
 * Layer 3 Call Detail Record (CDR) JSON schema for verifiable multi-tier delegation auditing.
+* Layer 4 registry federation and Layer 5 settlement, both at an early stage of design.
+
+Known gaps in this draft are listed in Section 9.
 
 # **2\. Terminology & RFC 2119 Standards**
 
@@ -80,7 +83,7 @@ Enforcement proxies MUST emit a JSON-formatted Call Detail Record (CDR) upon com
 
   "sender_address": "trothline://agent.trothline.org/node-8812",
 
-  "recipient_address": "trothline://agent.partner.com/billing-v2",
+  "recipient_address": "trothline://agent.example.com/billing-v2",
   "timestamp": "2026-09-24T11:07:57Z",
   "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "execution_status": "SUCCESS",
@@ -107,7 +110,7 @@ To prevent single points of failure and support cross-organizational agent disco
 
 ## **6.2 BFT Consensus & State Synchronization**
 
-Multi-region sovereign nodes MUST utilize a Byzantine Fault Tolerant (BFT) consensus protocol (e.g., Raft or Tendermint BFT) to synchronize public key infrastructure records and access control policy revisions across multi-tenant cloud enclaves.
+Multi-region sovereign nodes MUST utilize a Byzantine Fault Tolerant (BFT) consensus protocol (e.g., Tendermint BFT) to synchronize public key infrastructure records and access control policy revisions across multi-tenant cloud enclaves.
 
 # **7\. Layer 5: Clearinghouse, Micro-Transactions & Escrow Settlement**
 
@@ -123,27 +126,42 @@ For high-value autonomous task delegation, agents MAY establish time-locked escr
 
 # **8\. Security Considerations & Threat Model**
 
-* **Replay Attacks:** Prevented by enforcing strict timestamp skew windows and tracking unique X-TRTH-TX-ID nonces.
-* **Address Unlinkability:** Dynamic address rotation ensures third-party passive observers cannot aggregate behavioral profiles across sessions.
+* **Replay Attacks:** Mitigated by enforcing strict timestamp skew windows and tracking unique X-TRTH-TX-ID nonces.
+* **Address Unlinkability:** Dynamic address rotation is intended to make it harder for third-party passive observers to aggregate behavioral profiles across sessions.
 * **Key Isolation:** Private keys remain isolated inside HSM/TEE hardware boundaries.
 * **Combinatorial Explosion Bounding:** Decoupling session logging from pairwise keying reduces key management overhead from \$O(N^2)\$ quadratic growth to \$O(N)\$ linear scaling.
 
-# **Appendix A: Implementation Reference & Conformance Test Suite**
+# **9\. Known Gaps in This Draft**
 
-This appendix provides the reference implementations, framework integrations, and automated unit testing tools for deploying and validating Trothline Protocol compliance across multi-agent networks.
+The following points are open for comment and are expected to change before a final release:
 
-## **A.1 Framework Wrappers & Integration Decorators**
+1. **Signature coverage:** The signature in Section 4 covers the payload, X-TRTH-TX-ID and X-TRTH-Timestamp only. It does not cover the sender, recipient, session or parent transaction headers, so changes to those headers would not be detected.
+2. **Payload encoding:** The exact byte encoding and ordering of the values that are hashed and signed is not yet defined.
+3. **Reference code:** The example in Appendix A.2 does not yet implement Sections 3 to 5. The differences are listed there.
+4. **Layers 4 and 5:** Registry federation, consensus and settlement are outlined but not specified in enough detail to implement.
 
-To simplify adoption across enterprise agent ecosystems, Trothline provides native @trothline\_enforce decorators and SDK wrappers for major orchestration frameworks:
+# **Appendix A: Illustrative Code and Planned Tooling**
 
-* **LangChain:** Native middleware wrappers around LangChain tools and callbacks to auto-inject Trothline headers and emit Call Detail Record (CDR) audit entries.
-* **AutoGen:** Conversational middleware adapters managing address rotation and parent-child transaction headers (X-TRTH-Parent-TX) across multi-agent group chats.
-* **CrewAI:** Task and tool execution wrappers providing deterministic delegation audit trails for role-based agent fleets.
-* **TypeScript SDK:** Client and proxy middleware package (trothline-proxy-ts) for Node.js and browser-based agent runtimes.
+This appendix contains an illustrative code example and describes planned integrations and tests. It is not a conforming implementation.
 
-## **A.2 Reference Enforcement Proxy Middleware (trothline\_proxy.py)**
+## **A.1 Planned Framework Integrations**
 
-The following Python reference implementation demonstrates lightweight inline enforcement proxy logic, handling header generation, HMAC-SHA256 signature calculation, address lookup, and CDR generation:
+The following are planned and are not yet available:
+
+* **LangChain:** Middleware wrappers around LangChain tools and callbacks to inject Trothline headers and emit Call Detail Record (CDR) audit entries.
+* **AutoGen:** Conversational middleware adapters to manage address rotation and parent-child transaction headers (X-TRTH-Parent-TX) across multi-agent group chats.
+* **CrewAI:** Task and tool execution wrappers to provide delegation audit trails for role-based agent fleets.
+* **TypeScript SDK:** Client and proxy middleware for Node.js and browser-based agent runtimes.
+
+## **A.2 Illustrative Proxy Example (trothline\_proxy.py)**
+
+The following Python example shows header generation, payload signing and CDR creation in simplified form. **It does not conform to this specification and MUST NOT be used in production.** In particular, it:
+
+* signs with a shared secret (HMAC-SHA256), not the Ed25519 or ECDSA key pair required by Section 3.1
+* omits the X-TRTH-Recipient-ID and X-TRTH-Session-ID headers and adds a non-standard X-TRTH-Address header
+* uses a Unix timestamp and a hexadecimal signature, not ISO-8601 and Base64
+* produces a simplified CDR that does not match the schema in Section 5
+* does not contact a registry, verify incoming signatures or enforce access policies
 
 ```py
 import hashlib
@@ -157,9 +175,9 @@ from typing import Dict, Any, Optional
 class TrothlineProxyMiddleware:
     """
 
-    Lightweight Reference Enforcement Proxy for Trothline Protocol.
-    Handles header generation, signature verification, address rotation lookup,
-    and Call Detail Record (CDR) audit logging.
+    Simplified, non-conforming example for Trothline Protocol.
+    Generates headers, signs payloads and records a basic Call Detail Record
+    (CDR). It does not verify signatures, look up addresses or enforce policy.
     """
     def __init__(self, registry_url: str, secret_key: str):
         self.registry_url = registry_url
@@ -167,7 +185,7 @@ class TrothlineProxyMiddleware:
         self.cdr_log = []
 
     def generate_signature(self, payload: Dict[str, Any], timestamp: float) -> str:
-        """Generates HMAC-SHA256 signature for payload verification."""
+        """Generates an HMAC-SHA256 signature for the payload."""
         canonical_payload = json.dumps(payload, sort_keys=True)
         message = f"{timestamp}:{canonical_payload}".encode('utf-8')
         return hmac.new(self.secret_key, message, hashlib.sha256).hexdigest()
@@ -195,7 +213,7 @@ class TrothlineProxyMiddleware:
             "timestamp": timestamp,
             "payload_hash": hashlib.sha256(json.dumps(payload, sort_keys=True).encode('utf-8')).hexdigest(),
             "signature": signature,
-            "status": "VERIFIED_AND_ENFORCED"
+            "status": "SIGNED"
         }
         self.cdr_log.append(cdr_record)
 
@@ -223,12 +241,11 @@ class TrothlineProxyMiddleware:
         }
 ```
 
-## **A.3 Conformance Unit Test Suite (test\_trothline\_proxy.py)**
+## **A.3 Planned Conformance Tests**
 
-Protocol conformance is validated using the automated unit test suite (test\_trothline\_proxy.py). The test suite verifies:
+A conformance test suite is planned and has not been published yet. It is intended to verify:
 
-* HMAC-SHA256 signature generation and canonical payload hashing integrity.
-* Propagation and injection of mandatory X-TRTH-\* HTTP/gRPC request headers.
+* Signature generation and verification, and payload hashing.
+* Presence and format of the mandatory X-TRTH-\* HTTP/gRPC request headers.
 * Correct formatting and linking of Call Detail Record (CDR) logs, including parent-child transaction IDs (TX\_parent \-\> TX\_child).
 * Replay protection and timestamp skew validation within acceptable tolerance windows.
-
