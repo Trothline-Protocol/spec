@@ -11,15 +11,13 @@ The Trothline Protocol specification and example code are licensed under the Apa
 
 # **OFFICIAL PRESS RELEASE**
 
-*Note: This press release was originally issued by Garratt Technology Ltd on September 24, 2026. Since October 1, 2026, the company has been named Trothline Limited. The text was corrected in December 2026.*
-
-**FOR IMMEDIATE RELEASE**
+*Note: This press release was originally published on GitHub by Garratt Technology Ltd, this company has since officially been renamed to Trothline Limited.*
 
 ## **Introducing Trothline Protocol: The Telecom-Inspired Open Standard for Global Autonomous AI Agent Exchange & Security**
 
 *Open-source protocol adapts proven telecom switchboard patterns (IMSI/MSISDN/CDR) to address the \$N \\times M\$ key explosion bottleneck and support linear \$O(N)\$ multi-agent delegation auditing.*
 
-**LONDON, UK — September 24, 2026** — Today, Garratt Technology Ltd announced the release of the **Trothline Protocol**, a proposed open standard for identity and auditing, designed for autonomous AI agent networks.
+**LONDON, UK** — The **Trothline Protocol**, a proposed open standard for identity and auditing, designed for autonomous AI agent networks, was first published on GitHub on October 1, 2026 by Trothline Limited (formerly Garratt Technology Ltd).
 
 As enterprise AI adoption accelerates, multi-agent workflows encounter an intractable security challenge: establishing pairwise trust and key management across hundreds of interacting agents results in quadratic \$O(N^2)\$ credential explosion. Trothline Protocol aims to solve this bottleneck by adapting telecommunications architectural principles—decoupling permanent cryptographic identities from dynamic operational addresses and logging parent-child execution headers (\$TX\_{parent} \\to TX\_{child}\$) via Call Detail Records (CDRs).
 
