@@ -1,17 +1,18 @@
 # **Trothline Protocol \- Governance Structure & Intellectual Property Policy**
 
-**Document Version:** 1.0.0  
-**Effective Date:** September 24, 2026  
+**Document Version:** 1.1.0  
+**Effective Date:** September 24, 2026   
+**Revision Date:** January 1, 2027 (version 1.1.0)  
 Copyright (c) 2026 Trothline Limited  
 Licensed under the Apache License, Version 2.0 ([http://www.apache.org/licenses/LICENSE-2.0](http://www.apache.org/licenses/LICENSE-2.0))
 
 # **Summary Matrix**
 
-| Governance Dimension | Specification & Schemas | Reference Code & SDKs | Essential Patent Claims |
+| Governance Dimension | Specification & Schemas | Reference Code & SDKs | Patents |
 | :---- | :---- | :---- | :---- |
-| **Licensing Model** | Apache License 2.0 | Apache License 2.0 | Royalty-Free (RF) Non-Assertion |
-| **Primary Steward** | Technical Steering Committee (TSC) | Open Source Maintainers / TSC | Industry Alliance / Consortium (Phase 4\) |
-| **Contribution Path** | Public RFC Process (trothline-protocol/spec) | GitHub Code Reviews / CI | Contributor License Agreement (CLA), to be published |
+| **Licensing Model** | Apache License 2.0 | Apache License 2.0 | Apache License 2.0, section 3 |
+| **Primary Steward** | Chief Architect (Naomi Garratt), until the Technical Steering Committee (TSC) is appointed | Chief Architect (Naomi Garratt), until the TSC is appointed | Industry Alliance / Consortium (Phase 4\) |
+| **Contribution Path** | Chief Architect approves changes while in draft. Public RFC Process once final (trothline-protocol/spec) | GitHub Code Reviews / CI | Contributor License Agreement (CLA), to be published |
 
 # **1\. Mission and Open Standard Philosophy**
 
@@ -29,16 +30,13 @@ The example code in the specification, and any official reference implementation
 
 Commercial products and services of Trothline Limited are not reference implementations and are not covered by this section, even where they implement the protocol. They are supplied under their own terms.
 
-## **2.3 Royalty-Free (RF) Patent Commitment**
+## **2.3 Patents**
 
-To ensure that implementers can adopt the Protocol without legal friction or patent infringement concerns:
-
-* **Royalty-Free Non-Assertion Pledge:** All contributors to the Trothline Protocol specification irrevocably commit to grant implementers a non-exclusive, royalty-free, worldwide patent license under their Essential Claims to make, use, sell, offer for sale, or import implementations of the specification.
-* **Defensive Termination:** The patent commitment shall automatically terminate with respect to any party that files a patent infringement lawsuit against another implementer alleging that a Trothline Protocol-compliant implementation infringes its patent rights.
+From version 1.1.0 of this document, patent rights are updated to be covered by section 3 of the Apache License, Version 2.0.
 
 ## **2.4 Trade Marks**
 
-Trothline™, Trothline Protocol™ and the Trothline logo are trade marks of Trothline Limited. The licences and commitments in this document cover the specification, code and Essential Claims. They do not grant rights to use these names or the logo, including to claim certification, compatibility or endorsement. See [NOTICE.md](NOTICE.md).
+Trothline™, Trothline Protocol™ and the Trothline logo are trade marks of Trothline Limited. The licences in this document cover the specification and code. They do not grant rights to use these names or the logo, including to claim certification, compatibility or endorsement. See [NOTICE.md](NOTICE.md).
 
 ## **2.5 Compatibility Programme**
 
@@ -46,9 +44,9 @@ Trothline Limited may offer an optional, paid compatibility programme. Participa
 
 # **3\. Governance Structure**
 
-## **3.1 Phase 1: Technical Steering Committee (Current Model)**
+## **3.1 Phase 1: Chief Architect, then Technical Steering Committee (Current Model)**
 
-During the initial launch phase (Months 1–6), governance is managed by the **Trothline Technical Steering Committee (TSC)**, comprising founding architects, enterprise security advisors, and lead open-source maintainers. Until TSC members have been appointed, the Chief Architect (Naomi Garratt) carries out the functions of the TSC.
+The Chief Architect (Naomi Garratt) currently leads the protocol and carries out the functions of the **Trothline Technical Steering Committee (TSC)** until its members are appointed. The TSC will be created as interest in the protocol grows, and is intended to include founding architects, enterprise security advisors, and lead open-source maintainers.
 
 ### **3.1.1 Membership and Onboarding**
 
