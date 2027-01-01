@@ -61,7 +61,7 @@ The conformance test suite has not been published yet. Appendix A.3 of [SPECIFIC
 
 * [SPECIFICATION.md](SPECIFICATION.md): Trothline Protocol Technical Specification, including an illustrative Python example and a list of known gaps.
 * [GOVERNANCE.md](GOVERNANCE.md): Governance structure, intellectual property policy and RFC process.
-* [PRESS_RELEASE.md](PRESS_RELEASE.md): Launch press release.
+* [PRESS_RELEASE.md](PRESS_RELEASE.md): Press release.
 * [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md): Apache License 2.0, copyright and trade mark notice.
 
 # **Planned Framework Integrations**
@@ -76,9 +76,9 @@ The following integrations are planned and are not yet available in this reposit
 
 * **Specification Text:** Licensed under the [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0).
 * **Example Code:** Licensed under the [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0) (includes standard copyright headers and NOTICE requirements).
-* **Patent Policy:** See the Royalty-Free (RF) Patent Commitment in [GOVERNANCE.md](GOVERNANCE.md).
+* **Patent Policy:** Patent rights are covered by section 3 of the Apache License 2.0. See section 2.3 of [GOVERNANCE.md](GOVERNANCE.md).
 * **Trade Marks:** Trothline™ and Trothline Protocol™ are trade marks of Trothline Limited. See [NOTICE.md](NOTICE.md).
 
 # **Community & Contributing**
 
-We welcome contributions from framework maintainers, enterprise security architects, and AI safety researchers! Please read the RFC process and code of conduct in [GOVERNANCE.md](GOVERNANCE.md) before submitting pull requests or RFC proposals.
+We welcome comments and suggestions from framework maintainers, enterprise security architects, and AI safety researchers. Please open a GitHub issue. We are not accepting pull requests from outside contributors until the Contributor License Agreement is published. The change process and code of conduct are in [GOVERNANCE.md](GOVERNANCE.md).
